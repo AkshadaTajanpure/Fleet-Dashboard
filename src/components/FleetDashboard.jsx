@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { Play, Pause, RotateCcw } from "lucide-react";
-import "./FleetDashboard.css";
+import "../App.css";
 
 const TRIP_FILES = [
   "trip_1_cross_country.json",
